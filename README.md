@@ -14,7 +14,7 @@ Rheo reasoning tooling.
 
 ```toml
 [dependencies]
-rheo-algebra = "0.2"
+rheo-algebra = "0.3"
 ```
 
 ```bash
