@@ -44,3 +44,9 @@ required-features = ["reference", "small-dense", "dense", "sparse", "topology"]
 [[example]]
 name = "topology_compare"
 required-features = ["topology"]
+
+# Dev linkage: the reference backend cross-checks against the local
+# Clifford fork (PGA bug fixes land there first). Publish strips paths;
+# crates.io consumers get clifford 0.3.
+[patch.crates-io]
+clifford = { path = "../../../clifford/crates/clifford" }

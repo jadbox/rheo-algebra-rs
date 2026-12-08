@@ -70,8 +70,6 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 [[package]]
 name = "clifford"
 version = "0.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "90a384a1f6c1565a5fe8993765dd45f543db3ee4a7d5cc4d155f2d367238106d"
 dependencies = [
  "approx",
  "generic-array",
